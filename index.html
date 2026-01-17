@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Generaciones y Reflexiones</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(0,0,0,0.4);
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    header p {
+      font-style: italic;
+      margin-top: 0.5rem;
+    }
+    .timeline {
+      position: relative;
+      max-width: 900px;
+      margin: auto;
+      padding: 2rem 0;
+    }
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 6px;
+      background-color: #fff;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -3px;
+    }
+    .container {
+      padding: 1rem 2rem;
+      position: relative;
+      background-color: inherit;
+      width: 50%;
+    }
+    .container.left { left: 0; }
+    .container.right { left: 50%; }
+    .content {
+      padding: 1rem;
+      background: rgba(255,255,255,0.1);
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+    .content:hover {
+      transform: scale(1.05);
+      background: rgba(255,255,255,0.2);
+    }
+    .date {
+      font-weight: bold;
+      color: #ffd700;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(0,0,0,0.4);
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Generación va, generación viene</h1>
+    <p>Reflexiones de un hombre de 42 años</p>
+  </header>
+
+  <div class="timeline">
+    <div class="container left">
+      <div class="content">
+        <p class="date">1999</p>
+        <p>Niños iniciando su vida escolar. Hoy ya adultos graduados hace seis años.</p>
+      </div>
+    </div>
+    <div class="container right">
+      <div class="content">
+        <p class="date">2010</p>
+        <p>Tiempo dedicado a la iglesia y escuela dominical. Los niños de entonces hoy son adultos.</p>
+      </div>
+    </div>
+    <div class="container left">
+      <div class="content">
+        <p class="date">2014</p>
+        <p>Obsesión por una mujer. Reflexión: si hubiese empezado una carrera, hoy sería profesional.</p>
+      </div>
+    </div>
+    <div class="container right">
+      <div class="content">
+        <p class="date">2020</p>
+        <p>Generación que se graduó en pandemia. Jóvenes ya trabajando en programación y tecnología.</p>
+      </div>
+    </div>
+    <div class="container left">
+      <div class="content">
+        <p class="date">2026</p>
+        <p>Reflexión presente: aprovechar la mañana, proyectos personales, y aceptar responsabilidades.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>"Generación va, generación viene; mas la tierra siempre permanece" - Eclesiastés 1:4</p>
+  </footer>
+</body>
+</html>
